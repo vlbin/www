@@ -1,3 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+	--font-sans: "Familjen Grotesk", system-ui, sans-serif;
+}
+
 :root {
 	--col-bg-primary: #ffffff;
 	--col-bg-secondary: #ededed;

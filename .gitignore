@@ -173,3 +173,13 @@ dist
 
 # Finder (MacOS) folder config
 .DS_Store
+
+# astro
+.astro/
+
+# cloudflare
+.wrangler/
+.cf/
+
+worker-configuration.d.ts
+.cloudflare/
